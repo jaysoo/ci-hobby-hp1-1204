@@ -40,7 +40,7 @@ workflows:
         uses: 'nrwl/nx-cloud-workflows/v6.1/workflow-steps/install-browsers/main.yaml'
     # Your GitHub Actions CI distributed tasks to these machines: these workers do the same.
     # https://nx.dev/docs/reference/nx-cloud/ci-config#jobsjobworkers
-    workers: '3 linux-medium-js'
+    workers: '1 linux-medium-js'
     env:
       NODE_VERSION: '24'
     steps:
